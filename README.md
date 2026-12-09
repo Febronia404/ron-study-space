@@ -1,53 +1,57 @@
-# RON Study Space
+<h1 align="center">RON Study Space</h1>
 
-A practice-question site for my college subjects. You pick a subject, then a lecture, a section or an exam paper, and answer multiple-choice questions one at a time. After every answer it tells you whether you were right and why.
+<p align="center"><em>موقع صغير للمذاكرة: تختاري المادة، تختاري المحاضرة أو السكشن، وتجاوبي سؤال ورا سؤال.</em></p>
 
-Live: https://files.instinct.com/0a6w8fj03exy-ron-study-space
+النسخة الشغالة: https://files.instinct.com/0a6w8fj03exy-ron-study-space
 
-## Why I made it
+## ليه عملته
 
-My revision material is a pile of PDFs: lecture slides, section sheets, midterms and question banks. Reading them again is slow, and it is easy to skip the parts I already know while telling myself I studied them.
+مذاكرتي كلها PDF: سلايدات محاضرات، شيتات سكاشن، ميدتيرمات وبنوك أسئلة. إني أقراها تاني بطيء، وسهل أوصل لنقطة وأقول لنفسي "أنا عارفة ده" وأنا مش عارفاه.
 
-I wanted to practise them the way they come in the exam, one question at a time with the answer checked straight away, and then go back over only the questions I got wrong. So the questions from those files sit behind a picker instead.
+عايزة أتدرّب عليها بالشكل اللي هي جاية بيه في الامتحان: سؤال ورا سؤال، والتصحيح على طول، وبعدها أرجع للغلط بس. فطلّعت الأسئلة من الملفات وحطيتها ورا شاشة اختيار.
 
-## What it does
+## بتعمل إيه
 
-Seven subjects: Computer Networks, OOP (C++), Machine Learning, Computer Vision, Computer Architecture, Information Retrieval and Web Search, and Scientific Writing. Around 3,000 questions in total.
+سبع مواد: Computer Networks و OOP (C++) و Machine Learning و Computer Vision و Computer Architecture و Information Retrieval and Web Search و Scientific Writing. حوالي ٣٠٠٠ سؤال.
 
-Inside a subject you can practise by lecture, by section, by topic, by source (midterms, quizzes and question banks), or everything shuffled. There is also a mode that skips the questions you have already answered, and "Continue where I stopped".
+جوه كل مادة تقدري تتدرّبي **بالمحاضرة**، أو **بالسكشن**، أو **بالموضوع**، أو **بالمصدر** (ميدتيرم، كويز، بنك أسئلة)، أو كل الأسئلة مخلوطة. وفي وضع بيتخطى الأسئلة اللي جاوبتيها قبل كده، وزرار "Continue where I stopped".
 
-Every question carries where it came from: the lecture, the section, and the exam paper or bank it appeared in. Questions that were written for slides that had none of their own are labelled with the lecture and slide they belong to instead.
+كل سؤال مكتوب جنبه مصدره: المحاضرة والسكشن، والامتحان أو البنك اللي جه منه. والأسئلة اللي اتكتبت لسلايدات مفيهاش أسئلة، متعلّمة بالمحاضرة والسلايد بتاعها.
 
-Tap an answer and you get right or wrong plus a short explanation of the idea behind it. At the end of a set you get the score, a line that changes with the score, the questions you missed with their explanations, and a button to redo only those.
+تدوسي على إجابة، تلاقي صح أو غلط مع شرح قصير للفكرة. وفي آخر المجموعة: الدرجة، وجملة بتتغير حسب الدرجة، والأسئلة اللي غلطتي فيها مع شرحها، وزرار تعيدي بيه الغلط بس.
 
-Progress stays until you reset it. If the browser forgets it, the "Keep my progress" box gives you a backup code you can paste back later.
+التقدّم بيفضل محفوظ لحد ما تمسحيه. ولو المتصفح نسيه، في صندوق "Keep my progress" بيديكي backup code ترجعيه بعدين.
 
-The interface is in English and the feedback after each answer, and the line at the end, are in Egyptian Arabic. That part is for me, and it is how I talk to myself about my own studying.
+الواجهة إنجليزي، والتعليق اللي بعد كل إجابة والجملة الأخيرة بالمصري — عشان دي الحتة اللي أنا بتكلم بيها مع نفسي.
 
-## How it is built
+## إزاي اتبنى
 
-One static page: HTML, CSS and JavaScript, no framework, no server, no accounts and no tracking. The questions are data in the page and all the checking happens in the browser.
+صفحة واحدة: HTML و CSS و JavaScript، من غير framework، ومن غير سيرفر، ومن غير حساب، ومن غير تتبع. الأسئلة بيانات جوه الصفحة، والتصحيح كله في المتصفح.
 
-The look is the soft pink and beige I wanted, with the subjects colour-coded so I can find mine quickly.
+الشكل هو الوردي والبيج اللي عاجبني، وكل مادة ليها لون.
 
-## Screenshots
+## صور
 
-The subject picker:
+شاشة اختيار المادة:
 
-![Subject picker](images/01-subjects.png)
+![اختيار المادة](images/01-subjects.png)
 
-Practising one lecture at a time:
+التدريب على محاضرة واحدة:
 
-![By lecture](images/02-by-lecture.png)
+![بالمحاضرة](images/02-by-lecture.png)
 
-A question with its sources, answered:
+سؤال بمصادره، بعد ما اتجاوب:
 
-![Question with feedback](images/03-question.png)
+![سؤال مع التعليق](images/03-question.png)
 
-The end of a set: score, the questions I missed, and redo:
+آخر المجموعة: الدرجة، والغلط، والإعادة:
 
-![Result](images/04-result.png)
+![النتيجة](images/04-result.png)
 
-## Note on the content
+## ملاحظة عن المحتوى
 
-The questions come from my own college material: lecture slides, section sheets and past papers. They belong to the people who wrote them. This is my revision tool, not a question bank I am publishing as my own.
+الأسئلة جاية من مواد الكلية بتاعتي: سلايدات المحاضرات وشيتات السكاشن والامتحانات القديمة. وهي ملك اللي كتبوها. ده موقع للمذاكرة، مش بنك أسئلة بنشره على إنه بتاعي.
+
+## مين ورا ده
+
+طالبة سنة تانية ذكاء اصطناعي، بحب أعمل أدوات صغيرة لنفسي بدل ما أستنى حد يعملها. ده واحد منهم.
