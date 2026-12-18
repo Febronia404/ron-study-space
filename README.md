@@ -1,3 +1,7 @@
+<img src="images/study-banner.svg" width="100%" alt="A quiz card with three answers gets the right one ticked, then the next question slides in, while seven coloured subject chips bob above and a pink progress bar fills" />
+
+*One question at a time, corrected straight away, then the next one slides in.*
+
 <h1 align="center">RON Study Space</h1>
 
 <p align="center"><em>A small site for studying: pick a subject, pick a lecture or a section, and answer one question after another.</em></p>
