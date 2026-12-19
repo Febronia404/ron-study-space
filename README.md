@@ -6,8 +6,6 @@
 
 <p align="center"><em>A small site for studying: pick a subject, pick a lecture or a section, and answer one question after another.</em></p>
 
-Live version: https://files.instinct.com/0a6w8fj03exy-ron-study-space
-
 ## Why I built it
 
 All my studying is PDFs: lecture slides, section sheets, midterms and question banks. Reading them again is slow, and it's easy to reach a point and tell yourself "I know this" when I don't.
